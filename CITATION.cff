@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "The 100 Billion AI Architecture — The Evidence-Bonded Commons"
+version: 1.0.0
+date-released: 2026-12-14
+authors:
+  - name: "Touraj Torabtarki"
+    role: "Direction"
+  - name: "Microsoft 365 Copilot"
+    role: "Copilot Architecture and Red-Team"
+  - name: "Muse 2"
+    role: "Independent Architecture, Adversarial Red-Team, Final Synthesis"
+license: CC-BY-4.0
+abstract: "Design/vision only. A human-centered constitution for coordinating artificial intelligence at extreme scale. Not implemented or validated."
